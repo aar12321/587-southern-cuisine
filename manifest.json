@@ -1,0 +1,37 @@
+{
+  "business": "587 Southern Cuisine",
+  "vertical": "restaurant",
+  "category": "Soul food",
+  "city": "Macon GA",
+  "slug": "587-southern-cuisine",
+  "art_direction": "Soul-food amber warmth; inviting serif display",
+  "theme_key": "soul-amber",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#1C1410",
+    "paper": "#FFF9F0",
+    "accent": "#D97706",
+    "secondary": "#059669"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(478) 318-0695",
+    "address": "344 Second St, Macon GA 31201",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
